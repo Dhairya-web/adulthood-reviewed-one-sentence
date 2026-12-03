@@ -1,7 +1,7 @@
 import { chmodSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const REVIEW = 'Two stars: bought it for the freedom; now my peak joy is an empty sink and someone else cancelling plans.';
+const REVIEW = 'One star, terrible return policy and I just spent $80 on trash bags, dish soap, and nothing to eat.';
 
 if (REVIEW.includes('\n') || REVIEW.length < 1 || REVIEW.length > 160) {
   throw new Error(`Invalid review length or line break: ${REVIEW.length}`);
